@@ -1,11 +1,4 @@
-node_modules/
+node_modules
 .env
-dist/
-build/
-coverage/
-
-Backend/node_modules/
-Frontend/node_modules/
-
-Backend/.env
-Frontend/.env
+dist
+build
